@@ -1,0 +1,8 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Methods &amp; Sources · BC Ferries Electric vs. Fixed Link</title><link rel="canonical" href="https://sanh2o.github.io/bc-ferry-electrification-vs-bridge/methods.html"><link rel="stylesheet" href="css/site.css"></head><body>
+<header class="mast"><div class="in"></div></header><main class="wrap doc"><section class="hero"><div class="kicker">Methods &amp; sources</div><h1>Vessel electrification &amp; fixed-link equations</h1><p class="thesis">Computed in-browser from <code>web/js/model.js</code> and <code>web/data/study.json</code>.</p></section>
+<h2>Core equations</h2><div class="eq">Pack_MWh = (Crossing_MWh · 2.2) / 0.80     Charge_MW = Crossing_MWh / Dwell_h
+Link_$/AEQ = (CapEx · (CRF_50 + 0.011)) / (Annual_AEQ · (1 + Induced))</div>
+<h2>Model parameters</h2><div class="tbl"><table><thead><tr><th>Key</th><th>Parameter</th><th class="n">Default</th><th class="n">Range</th><th>Kind</th><th>Basis</th></tr></thead><tbody id="param-rows"></tbody></table></div>
+<h2>Primary sources</h2><div class="tbl"><table><thead><tr><th>Source</th><th>Coverage</th></tr></thead><tbody id="source-rows"></tbody></table></div></main>
+<footer><div class="in"></div></footer><script type="module" src="js/methods.js"></script></body></html>

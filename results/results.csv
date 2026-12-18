@@ -1,0 +1,7 @@
+code,route,dist_nm,annual_vehicles,fy26_cxl,diesel_cad_aeq,ev_cad_aeq,fixed_link_cad_aeq,ev_feasible,breakeven_mult,co2_saved_t,winner
+01,Tsawwassen–Swartz Bay,24,2210641,143,95.3,70.4,391.0,false,5.5x,140596,diesel-ferry
+02,Horseshoe Bay–Nanaimo,30,1162425,62,126.2,93.1,878.9,false,9.4x,105791,diesel-ferry
+03,Horseshoe Bay–Langdale,10.5,1241590,48,61.6,50.9,151.9,true,4.0x,33097,electric-ferry
+04,Swartz Bay–Fulford,5.5,350869,10,96.1,88.9,176.7,true,2.7x,7374,electric-ferry
+19,Nanaimo–Gabriola,3.6,482645,38,86.0,73.8,78.0,true,1.4x,14011,electric-ferry
+26,Skidegate–Alliford Bay,3.5,55999,83,434.7,402.1,514.1,true,1.7x,5564,electric-ferry

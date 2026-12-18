@@ -1,0 +1,14 @@
+{
+  "strait_georgia": {
+    "mean_gust_ms": 7.23,
+    "p99_gust_ms": 18.2,
+    "hrs_ge_15ms_yr": 359.6,
+    "hrs_ge_20ms_yr": 38.0
+  },
+  "hecate_strait": {
+    "mean_gust_ms": 9.65,
+    "p99_gust_ms": 26.2,
+    "hrs_ge_15ms_yr": 1295.8,
+    "hrs_ge_20ms_yr": 451.8
+  }
+}
